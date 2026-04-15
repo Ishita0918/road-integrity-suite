@@ -1,0 +1,6 @@
+train: C:\Users\ishita\road-integrity-suite\data\dataset\train\images
+val: C:\Users\ishita\road-integrity-suite\data\dataset\valid\images
+test: C:\Users\ishita\road-integrity-suite\data\dataset\test\images
+
+nc: 4
+names: ['alligator', 'lateral', 'longitudinal', 'pothole']
